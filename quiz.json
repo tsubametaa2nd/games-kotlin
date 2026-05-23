@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "pertanyaan": "Siapakah presiden pertama Republik Indonesia?",
+    "opsi": ["Soeharto", "Ir. Soekarno", "B.J. Habibie", "Prabowo Subianto"],
+    "jawaban_benar": 1
+  },
+  {
+    "id": 2,
+    "pertanyaan": "Proses tumbuhan membuat makanannya sendiri dengan bantuan cahaya matahari disebut?",
+    "opsi": ["Respirasi", "Transpirasi", "Fotosintesis", "Fermentasi"],
+    "jawaban_benar": 2
+  },
+  {
+    "id": 3,
+    "pertanyaan": "Berapakah hasil dari operasi hitung 15 x 3 - 10 : 2?",
+    "opsi": ["25", "30", "35", "40"],
+    "jawaban_benar": 3
+  },
+  {
+    "id": 4,
+    "pertanyaan": "Apa bahasa Inggris dari kata 'Kucing'?",
+    "opsi": ["Pig", "Cat", "Dog", "Horse"],
+    "jawaban_benar": 1
+  },
+  {
+    "id": 5,
+    "pertanyaan": "Gunung tertinggi di dunia adalah?",
+    "opsi": [
+      "Gunung Everest",
+      "Gunung Kilimanjaro",
+      "Gunung Fuji",
+      "Puncak Jaya"
+    ],
+    "jawaban_benar": 0
+  },
+  {
+    "id": 6,
+    "pertanyaan": "Hewan yang memakan daging dikelompokkan sebagai?",
+    "opsi": ["Herbivora", "Omnivora", "Karnivora", "Insektivora"],
+    "jawaban_benar": 2
+  },
+  {
+    "id": 7,
+    "pertanyaan": "Candi Borobudur yang merupakan candi Buddha terbesar di dunia terletak di provinsi?",
+    "opsi": [
+      "Jawa Barat",
+      "Jawa Timur",
+      "Jawa Tengah",
+      "Daerah Istimewa Yogyakarta"
+    ],
+    "jawaban_benar": 2
+  },
+  {
+    "id": 8,
+    "pertanyaan": "Jika nilai dari persamaan x + 5 = 12, maka nilai x adalah?",
+    "opsi": ["5", "6", "7", "8"],
+    "jawaban_benar": 2
+  },
+  {
+    "id": 9,
+    "pertanyaan": "Which of the following is a verb? (Mana dari berikut ini yang merupakan kata kerja?)",
+    "opsi": ["Beautiful", "Quickly", "Running", "Table"],
+    "jawaban_benar": 2
+  },
+  {
+    "id": 10,
+    "pertanyaan": "Benua terbesar di dunia adalah?",
+    "opsi": ["Afrika", "Eropa", "Amerika", "Asia"],
+    "jawaban_benar": 3
+  }
+]
